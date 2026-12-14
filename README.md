@@ -144,5 +144,5 @@ Para mim, a tecnologia é mais do que uma carreira: é um estilo de vida pautado
 ---
 
 <p align="center">
-<sub>Gabriel Purper Andrade e Silva · Built with ❤️ + YOU <a href="https://www.gitskins.com">GitSkins</a></sub>
+<sub>Gabriel Purper Andrade e Silva · Built with ❤️ + <a href="https://www.gitskins.com">GitHub</a></sub>
 </p>
